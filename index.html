@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Build Automaticity — Page 2</title>
+
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Freemans+Gothic+Book&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- INTERNAL CSS -->
+    <style>
+      /* GLOBAL ---------------------------------------------------- */
+
+      :root {
+        --blue-600: #23408f;
+        --header-bg: #d3d9e9;
+        --grid-border: #b9b9b9;
+        --add-btn: #ec6b5e;
+        --input-bg: #f4f4f4;
+        --shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+      }
+
+      body {
+        font-family: "Poppins", sans-serif;
+        color: #222;
+      }
+
+      .page-wrap {
+        max-width: 960px;
+        padding-left: 85px;
+        padding-right: 85px;
+        margin: 30px auto;
+      }
+
+      .top-accent {
+        height: 34px;
+        border-radius: 4px;
+        background: linear-gradient(
+          90deg,
+          #b34f9e 0%,
+          #ec6b5e 35%,
+          #b65b1f 100%
+        );
+        margin-bottom: 22px;
+      }
+
+      /* TITLES */
+
+      .small-title {
+        font-size: 16px;
+        font-weight: 600;
+        letter-spacing: 3%;
+        text-transform: uppercase;
+        color: #333;
+      }
+
+      .big-title {
+        font-family: "Freemans Gothic Book", serif;
+        font-size: 50px;
+        line-height: 52px;
+        font-weight: 400;
+        color: var(--blue-600);
+      }
+
+      /* LIST */
+
+      .instruction-list {
+        font-size: 16px;
+        line-height: 175%;
+        padding-left: 20px;
+      }
+
+      /* GRID */
+
+      .compound-grid {
+        width: 100%;
+        border: 1px solid var(--grid-border);
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: var(--shadow);
+      }
+
+      .c-row {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        background: #ffffff;
+      }
+
+      .c-row.alt {
+        background: #e9ecf4;
+      }
+
+      .c-cell {
+        padding: 10px 12px;
+        font-size: 18px;
+        line-height: 30px;
+        border-right: 1px solid var(--grid-border);
+        border-bottom: 1px solid var(--grid-border);
+      }
+
+      .c-cell:last-child {
+        border-right: none;
+      }
+
+      .c-row:last-child .c-cell {
+        border-bottom: none;
+      }
+
+      /* TIMED TABLE */
+
+      .timed-table .timed-head {
+        font-size: 20px;
+        line-height: 22px;
+        font-weight: 600;
+      }
+
+      .timed-item input {
+        border: 1px solid #686666;
+        background: var(--input-bg);
+        border-radius: 10px;
+        height: 44px;
+      }
+
+      /* Buttons */
+
+      .add-btn {
+        background: var(--add-btn);
+        color: #fff;
+        border-radius: 10px;
+        padding: 10px 20px;
+        font-weight: 600;
+        min-width: 120px;
+      }
+
+      .remove-btn {
+        background: #777;
+        color: #fff;
+        border-radius: 10px;
+        padding: 10px 20px;
+        font-weight: 600;
+        min-width: 120px;
+      }
+
+      /* FOOTER */
+
+      .contact-row {
+        font-size: 13px;
+        color: #666;
+        border-top: 1px solid #eee;
+        padding-top: 10px;
+      }
+
+      /* RESPONSIVE */
+
+      @media (max-width: 767.98px) {
+        .page-wrap {
+          padding-left: 20px;
+          padding-right: 20px;
+        }
+
+        .compound-grid {
+          overflow-x: auto;
+        }
+
+        .c-row {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="page-wrap">
+      <!-- Top Accent -->
+      <div class="top-accent"></div>
+
+      <!-- Titles -->
+      <div class="mb-3">
+        <div class="small-title">Build Fluency, Page 28</div>
+        <div class="big-title">Build Automaticity</div>
+      </div>
+
+      <!-- Instructions -->
+      <ul class="instruction-list">
+        <li>
+          Divide each compound word between the two or more smaller words.
+        </li>
+        <li>Pronounce each word with your teacher.</li>
+        <li>Practice reading the words on your own.</li>
+        <li>
+          When you’re ready, have a partner time you for one minute as you read
+          the words.
+        </li>
+      </ul>
+
+      <!-- Compound Word Grid -->
+      <div class="compound-grid mt-4">
+        <div class="c-row">
+          <div class="c-cell">outside</div>
+          <div class="c-cell">without</div>
+          <div class="c-cell">footprint</div>
+          <div class="c-cell">daylight</div>
+          <div class="c-cell">goldfish</div>
+        </div>
+
+        <div class="c-row alt">
+          <div class="c-cell">sunburn</div>
+          <div class="c-cell">wheelchair</div>
+          <div class="c-cell">rainbow</div>
+          <div class="c-cell">starfish</div>
+          <div class="c-cell">indoors</div>
+        </div>
+
+        <div class="c-row">
+          <div class="c-cell">classroom</div>
+          <div class="c-cell">ladybug</div>
+          <div class="c-cell">backbone</div>
+          <div class="c-cell">seashore</div>
+          <div class="c-cell">outdoors</div>
+        </div>
+
+        <div class="c-row alt">
+          <div class="c-cell">baseball</div>
+          <div class="c-cell">homework</div>
+          <div class="c-cell">cupcake</div>
+          <div class="c-cell">rooftop</div>
+          <div class="c-cell">daylight</div>
+        </div>
+
+        <div class="c-row">
+          <div class="c-cell">gridiron</div>
+          <div class="c-cell">sunburn</div>
+          <div class="c-cell">outside</div>
+          <div class="c-cell">wheelchair</div>
+          <div class="c-cell">starfish</div>
+        </div>
+
+        <div class="c-row alt">
+          <div class="c-cell">living room</div>
+          <div class="c-cell">backbone</div>
+          <div class="c-cell">seashore</div>
+          <div class="c-cell">rainbow</div>
+          <div class="c-cell">sunshine</div>
+        </div>
+      </div>
+
+      <!-- Timed Reading Table -->
+      <div class="timed-table mt-4">
+        <div class="row g-2 timed-head">
+          <div class="col-md-4">Words per Minute</div>
+          <div class="col-md-4">Date</div>
+          <div class="col-md-4">Partner</div>
+        </div>
+
+        <div class="timed-item row g-2 mt-1">
+          <div class="col-md-4">
+            <input class="form-control" placeholder="How many words?" />
+          </div>
+          <div class="col-md-4">
+            <input class="form-control" placeholder="Type today's date" />
+          </div>
+          <div class="col-md-4">
+            <input class="form-control" placeholder="Type partner's name" />
+          </div>
+        </div>
+
+        <div class="timed-item row g-2 mt-1">
+          <div class="col-md-4"><input class="form-control" /></div>
+          <div class="col-md-4"><input class="form-control" /></div>
+          <div class="col-md-4"><input class="form-control" /></div>
+        </div>
+
+        <div class="timed-item row g-2 mt-1">
+          <div class="col-md-4"><input class="form-control" /></div>
+          <div class="col-md-4"><input class="form-control" /></div>
+          <div class="col-md-4"><input class="form-control" /></div>
+        </div>
+
+        <button class="btn add-btn mt-3">Add</button>
+        <button class="btn remove-btn mt-3">Remove</button>
+      </div>
+
+      <!-- Footer -->
+      <div class="contact-row d-flex justify-content-between mt-4">
+        <div>www.alphagnito.com | contact@alphagnito.com | +91 63697 36093</div>
+        <div>
+          <a href="#">http://www.alphagnito.com</a> ·
+          <a href="#">contact@alphagnito.com</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
